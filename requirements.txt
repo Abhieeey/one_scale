@@ -1,6 +1,0 @@
-streamlit
-pandas 
-uuid
-datetime
-sqlite3
-pathlib
